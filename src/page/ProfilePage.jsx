@@ -1,6 +1,3 @@
-import imgChristina from "../assets/christina.jpg"
-import imgJohn from "../assets/John.png"
-import imgJack from "../assets/Jack.png"
 import { QRCodeSVG } from "qrcode.react";
 import {
   Phone,
