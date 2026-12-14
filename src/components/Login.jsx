@@ -2,7 +2,7 @@
 function Login() {
   return (
     <div>
-      <h1>welcome</h1>
+      <h1>Login Page</h1>
 
       <input
         type="text"
